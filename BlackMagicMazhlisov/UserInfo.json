@@ -1,0 +1,20 @@
+[
+  {
+    "Name": "Иван Иванов",
+    "Email": "ivan@mail.com",
+    "ContractId": "1001",
+    "Status": "VIP"
+  },
+  {
+    "Name": "Пётр Петров",
+    "Email": "petr@mail.com",
+    "ContractId": "1002",
+    "Status": "Обычный"
+  },
+  {
+    "Name": "Анна Сидорова",
+    "Email": "anna@mail.com",
+    "ContractId": "1003",
+    "Status": "VIP"
+  }
+]
